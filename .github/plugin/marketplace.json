@@ -26,6 +26,12 @@
       }
     },
     {
+      "name": "hello-agent-plugins",
+      "source": "./plugins/hello-agent-plugins",
+      "description": "Sample plugin demonstrating Agent Plugins 1.1.0 metadata, icon discovery, and hooks.",
+      "version": "1.0.0"
+    },
+    {
       "name": "awesome-copilot",
       "source": {
         "source": "github",

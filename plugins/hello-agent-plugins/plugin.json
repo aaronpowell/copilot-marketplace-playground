@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "hello-agent-plugins",
+  "displayName": "Hello Agent Plugins",
+  "version": "1.0.0",
+  "description": "Sample plugin demonstrating Agent Plugins 1.1.0 metadata, icon discovery, and hooks."
+}
